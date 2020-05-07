@@ -36,7 +36,7 @@ This is where your code lives! You will spend the vast majority of your time wor
 You will find two folders in it :
 
 - **`src/main/java`** : your application code! You will find the `main` method in the `App.java` file
-- **`src/test/java`** : this where you can write automated tests for your app. This is largely optional and you can delete the folder if you want.
+- **`src/test/java`** : this where you can write automated tests for your app. This is largely optional and you can delete the folder if you want. [Learn more about it](https://github.com/Raul6469/java-quickstart/wiki/Unit-tests)
 
 Note that you need to keep this folder structure in order to be able to build and run your app using Gradle. This structure is conventional in Java and you will encounter in most Java projects.
 

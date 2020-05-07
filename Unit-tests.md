@@ -8,7 +8,7 @@ You may have noticed Java files that are not part of your application, in the `s
 
 Unit tests are pieces of code that will execute code from your main application, and check that it behaves as expected.
 
-Let's say you are working on a calculator, and you have a `sum` method that return the sum of two integer paramters :
+Let's say you are working on a calculator, and you have a `sum` method that return the sum of two integer parameters :
 
 ```java
 public static int sum(int a, int b) {
@@ -29,7 +29,7 @@ So once you're done writing your feature, you can write a _unit test_ that will 
 
 `goodSumResult` is a classic Java method as you are used to write. The `@Test` above it is an "annotation" that marks tells the compiler this method is a test.
 
-`assertEquals` is a function that checks the equality between two paramters. The first one is what you know you expect, and the second one is what your application code actually returns. If both paramters are equals, your test is good! Otherwise, it will be marked as failed.
+`assertEquals` is a function that checks the equality between two parameters. The first one is what you know you expect, and the second one is what your application code actually returns. If both parameters are equals, your test is good! Otherwise, it will be marked as failed.
 
 Let's see your test in action! Run in a terminal in the project root folder the following command:
 
@@ -43,7 +43,7 @@ Gradle will build your app and execute all tests marked with the `@Test` annotat
 
 Your test passed!
 
-Now let's imagine someone broke your `sum` method, making it return only the first paramter:
+Now let's imagine someone broke your `sum` method, making it return only the first parameter:
 
 ```java
 public static int sum(int a, int b) {

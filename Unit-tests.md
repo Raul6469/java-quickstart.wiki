@@ -19,10 +19,10 @@ As your project grows, you will add more and more features, but you don't wont t
 So once you're done writing your feature, you can write a _unit test_ that will check that `sum` will always return the sum of the two parameters. It consists of a method that will call the `sum` function and check on an example that it's returning you the expected result.
 
 ```java
-    @Test
-    public void goodSumResult() {
-        assertEquals(5, Calculator.sum(2, 3));
-    }
+@Test
+public void goodSumResult() {
+    assertEquals(5, Calculator.sum(2, 3));
+}
 ```
 
 `goodSumResult` is a classic Java method as you are used to write. The `@Test` above it is an "annotation" that marks tells the compiler this method is a test.

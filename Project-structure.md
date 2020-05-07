@@ -44,7 +44,7 @@ These are configuration files for [git](https://git-scm.com/), a code versioning
 
 The `.gitattributes` file tells how git should manage your files.
 
-The `.gitignore` file is the most important one for git in any project! It's a list of all files and folders you want git to ignore. For example, you probably don't want to version and share your compiled `.class` files, as they are compiled from the `.java` source files. Gradle will also create some files on your computer that are made specifically for you, that won't work for your team mates, and you don't want to share these files either.
+The `.gitignore` file is the most important one for git in any project! It's a list of all files and folders you want git to ignore. For example, you probably don't want to version and share your compiled `.class` files, as they are compiled from the `.java` source files. Gradle will also create some files on your computer that are made specifically for you, that won't work for your teammates, and you don't want to share these files either.
 
 When you make changes to your application, you only want to share changes on your source files (the `.java` files) and nothing else. Having a complete `.gitignore` makes it possible.
 
@@ -54,7 +54,7 @@ If you see in git a file that you don't understand or that you didn't change, it
 
 These are files used by Gradle that contain some information about your project, such as the name of your application or the class name that holds the `main` method.
 
-They are necessary for Gradle to work properly. You can edit them if you want to customize Gradle behaviour for your app, but be sure that you and your team mates can still build and run your project!
+They are necessary for Gradle to work properly. You can edit them if you want to customize Gradle behaviour for your app, but be sure that you and your teammates can still build and run your project!
 
 ## `gradlew` and `gradlew.bat`
 

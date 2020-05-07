@@ -1,5 +1,3 @@
-# Unit tests
-
 You may have noticed Java files that are not part of your application, in the `src/test/java` folder. This folder holds **unit tests** for your application.
 
 > This is completely **OPTIONAL**, but it might be of some interest as it's usually a mark of good software quality. If you don't want to make unit tests, you can delete the whole `src/test` folder

@@ -1,5 +1,3 @@
-# Project structure
-
 ## `.github/` folder
 
 This folder holds some configuration files for GitHub, the website you're currently on :wink:

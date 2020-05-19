@@ -1,6 +1,6 @@
 ## `.github/` folder
 
-This folder holds some configuration files for GitHub, the website you're currently on :wink:
+This folder holds some configuration files for GitHub, the website that hosts repositories.
 
 In this repository, we only use it to hold some configuration for [GitHub Actions](https://github.com/features/actions). It's a tool integrated in GitHub that allows developers to ensure that the software they work has no errors. It consists of a "virtual machine", a new empty computer that boots just for you, and that can do anything you want. If it encounters any problem while doing what it is told to do, it will let you know.
 
